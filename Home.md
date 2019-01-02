@@ -1,3 +1,3 @@
-This project is abandoned.
+This app was never finalized and is abandoned since 2012.
 
-See the [DNSCrypt for Windows](https://www.dnscrypt.org/#dnscrypt-windows) page for alternatives.
+See the official [DNSCrypt](https://www.dnscrypt.info) project website for modern alternatives.
